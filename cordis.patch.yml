@@ -1,0 +1,9 @@
+# @lim324/dsh-key-pool 的 bundle 层 patch。
+#
+# 这里只负责把插件行插进组合；pools 的具体内容由 Settings 页写入
+# profile 的 cordis.patch.yml（- id: key-pool 的覆盖行），两者按 id 合并。
+- insert:
+    - id: key-pool
+      name: '@lim324/dsh-key-pool'
+      config:
+        pools: {}
